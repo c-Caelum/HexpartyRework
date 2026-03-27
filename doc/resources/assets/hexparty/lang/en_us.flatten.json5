@@ -1,0 +1,8 @@
+{
+  hexdoc: {
+    hexparty: {
+      title: "Hexparty Book",
+      description: "Hexparty addon for Hex Casting",
+    },
+  }
+}

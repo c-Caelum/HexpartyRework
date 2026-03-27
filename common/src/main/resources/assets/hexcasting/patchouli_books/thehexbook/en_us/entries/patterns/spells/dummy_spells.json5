@@ -1,0 +1,16 @@
+{
+  name: "hexparty.book.patterns.spells.dummy_spells",
+  category: "hexcasting:patterns/spells",
+  icon: "minecraft:spruce_sign",
+  advancement: "hexcasting:root",
+  pages: [
+    {
+      type: "hexcasting:pattern",
+      op_id: "hexparty:congratulate",
+      anchor: "hexparty:congratulate",
+      input: "entity",
+      output: "",
+      text: "hexparty.book.patterns.spells.dummy_spells.congratulate",
+    },
+  ],
+}
